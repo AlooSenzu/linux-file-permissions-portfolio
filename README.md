@@ -13,15 +13,10 @@ This project demonstrates practical use of Linux commands to analyze, manage, an
 
 ---
 
-## 📂 Project Structure
-
-
----
 
 ## 🔍 Key Tasks Performed
 
 ### 1. Check File Permissions
-```bash
 ls -la /home/researcher2/projects
 
 Identified file permissions and ownership
